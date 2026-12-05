@@ -1,1 +1,7 @@
 Added a new text for refernce purpose 
+*git branch --> used to list down all the branches in the repo.
+*git checkout branchName --> By using git checkout we can switch between the branches
+*git branch branchname --> Used to create a new branch
+*git branch -d branchname --> Used to delete a existing branch.
+*git checkout -b branch2 --> By using this we can create new branch and we can access/checkout the branch directly.
+*git branch -m branchname --> We can rename the branch and shift to there as well
